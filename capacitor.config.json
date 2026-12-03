@@ -1,0 +1,9 @@
+{
+  "appId": "com.smartbank.simulator",
+  "appName": "SmartBank Sim",
+  "webDir": "www",
+  "backgroundColor": "#020617",
+  "android": {
+    "allowMixedContent": false
+  }
+}
